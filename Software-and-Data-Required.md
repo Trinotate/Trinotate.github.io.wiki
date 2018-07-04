@@ -1,5 +1,3 @@
-# Software and Data Required
-
 ## Software Required
 
 ### Trinotate
