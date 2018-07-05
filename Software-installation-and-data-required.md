@@ -79,15 +79,7 @@ There are two places where you'll find `--cpu 1 --compat`.  Remove the `--cpu 1`
 
 ##### If it runs without error AND generates new `ecoli.xml`, `ecoli.gff`, and `ecoli.hmmreport` files (check the datestamps on the files via `ls -ltr`), then congratulate yourself for successfully installing **rnammer**. You will see something like bellow:
 
-    me@master ~/RNAMMER/example $ ls -ltr
-    total 196
-    -rwxr-xr-x 1 me me 30515 Mar  3  2006 ecoli.fsa
-    -rwxr-xr-x 1 me me 49454 Apr 16  2007 example
-    -rw-r--r-- 1 me me 30515 Jul  3 11:18 temp.11927.fsa
-    -rw-r--r-- 1 me me   634 Jul  3 11:18 11927.lsu.cf
-    -rw-r--r-- 1 me me 30515 Jul  3 11:18 temp.11952.fsa
-    -rw-r--r-- 1 me me   634 Jul  3 11:18 11952.ssu.cf
-    -rw-r--r-- 1 me me 30515 Jul  4 23:27 temp.20337.fsa
-    -rw-r--r-- 1 me me   634 Jul  4 23:27 20337.lsu.cf
+
+![](https://github.com/Trinotate/Trinotate.github.io/blob/master/images/terminal-RNAMMER-test.png)
 
 ## 2. Sequence Databases Required
