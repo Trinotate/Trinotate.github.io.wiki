@@ -15,8 +15,9 @@
 ### SQLite (required for database integration):
 http://www.sqlite.org/
 
-### NCBI BLAST+: Blast database Homology Search ([download](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)):
+### NCBI BLAST+: Blast database Homology Search ([Download latest version here](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)).
 http://www.ncbi.nlm.nih.gov/books/NBK52640/
+
 
 ### HMMER/PFAM Protein Domain Identification:
 http://hmmer.janelia.org/download.html
