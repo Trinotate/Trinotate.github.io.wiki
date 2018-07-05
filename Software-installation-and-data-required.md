@@ -37,7 +37,7 @@ Also update the path to where you have the signalP software installed eg.(in the
 * ### tmhmm v2 (free academic download)
 http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm
 
-You might need to edit the header lines of the scripts 'tmhmm' and 'tmhmmformat.pl' to read:
+You might need to edit the header lines of the scripts `tmhmm` and `tmhmmformat.pl` to read:
 
   `#!/usr/bin/env perl`
 
