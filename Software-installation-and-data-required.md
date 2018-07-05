@@ -1,50 +1,51 @@
-## Software Required
+## 1. Software Required
 
-### Trinotate
+* ### Trinotate
 
-* [Download Trinotate here](https://github.com/Trinotate/Trinotate/releases)
+    [Download Trinotate here](https://github.com/Trinotate/Trinotate/releases)
 
-### Trinity
-* [Trinity](http://trinityrnaseq.github.io/) [download](https://github.com/trinityrnaseq/trinityrnaseq/releases) (includes support for expression and DE analysis using RSEM and Bioconductor)
+* ### [Trinity](http://trinityrnaseq.github.io/)
+    Trinity includes support for expression and DE analysis using RSEM and Bioconductor ([download here](https://github.com/trinityrnaseq/trinityrnaseq/releases))
 
 >Note, Trinity is not absolutely required.  It is possible to use Trinotate with other sources of transcript data as long as suitable inputs are available.
 
-### [TransDecoder](http://transdecoder.github.io) for predicting coding regions in transcripts
-* [Download TransDecoder](https://github.com/TransDecoder/TransDecoder/releases)
+* ### [TransDecoder](http://transdecoder.github.io) for predicting coding regions in transcripts
+    [Download TransDecoder here](https://github.com/TransDecoder/TransDecoder/releases)
 
-### SQLite (required for database integration):
-http://www.sqlite.org/
+* ### SQLite (required for database integration):
+    http://www.sqlite.org/
 
-### NCBI BLAST+: Blast database Homology Search ([Download latest version here](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)).
-http://www.ncbi.nlm.nih.gov/books/NBK52640/
+* ### NCBI BLAST+: Blast database Homology Search ([Download latest version here](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)).
+    http://www.ncbi.nlm.nih.gov/books/NBK52640/
 
+* ### HMMER/PFAM Protein Domain Identification:
+    http://hmmer.org/
 
-### HMMER/PFAM Protein Domain Identification:
-http://hmmer.janelia.org/download.html
+## 2. Below are optional but recommended:
 
-Below are optional but recommended:
+* ### signalP v4 (free academic download)
+    http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp
 
-- signalP v4 (free academic download)
-http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp
+You should edit the following line to read like so, increasing the max number of entries that can be processed, in the **signalP** main script (eg. **/home/patrick/signalp-4.1/signalp** this file can be found where you unpacked signalP binaries):
 
-  #You should edit the following line to read like so, increasing the max number of entries that can be processed:
-  my $MAX_ALLOWED_ENTRIES=2000000;  # default is only 10000
+  `my $MAX_ALLOWED_ENTRIES=2000000;  # default is only 10000`
 
-  #also update the path to where you have the signalP software installed eg.:
-  $ENV{SIGNALP} = '/usr/local/src/signalp-4.1';
+Also update the path to where you have the signalP software installed eg.(in the same above file):
 
-- tmhmm v2 (free academic download)
+  `$ENV{SIGNALP} = '/usr/local/src/signalp-4.1';`
+
+* ### tmhmm v2 (free academic download)
 http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm
 
-  You might need to edit the header lines of the scripts 'tmhmm' and 'tmhmmformat.pl' to read:
-  #!/usr/bin/env perl
+You might need to edit the header lines of the scripts 'tmhmm' and 'tmhmmformat.pl' to read:
 
-- RNAMMER (free academic download)
+  `#!/usr/bin/env perl`
+
+* ### RNAMMER (free academic download)
 http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
 
-  Installation notes:
-
-	Installing RNAMMER requires a little bit of hacking, unfortunately, and if you follow the instructions below you will likely get it working.
+>**Installation notes:**
+>Installing RNAMMER requires a little bit of hacking, unfortunately, and if you follow the instructions below you will likely get it working.
     When you obtain the software bundle from the above website, be sure to untar it in a new directory. For example:
 
         mkdir RNAMMER
@@ -53,7 +54,7 @@ http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
         tar zxvf rnammer-1.2.src.tar.Z
 
 
-  a. RNAMMER requires the older version of hmmsearch (v2).  
+RNAMMER requires the older version of hmmsearch (v2).  
   You can obtain the hmmsearch_v2 at http://eddylab.org/software/hmmer/2.3/hmmer-2.3.tar.gz[http://eddylab.org/software/hmmer/2.3/hmmer-2.3.tar.gz].
   After building the software, rename this version of hmmsearch as 'hmmsearch2'.
 
