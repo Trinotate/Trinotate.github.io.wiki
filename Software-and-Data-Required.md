@@ -12,7 +12,7 @@
 ### [TransDecoder](http://transdecoder.github.io) for predicting coding regions in transcripts
 * [Download TransDecoder](https://github.com/TransDecoder/TransDecoder/releases)
 
-### sqlite (required for database integration):
+### SQLite (required for database integration):
 http://www.sqlite.org/
 
 ### NCBI BLAST+: Blast database Homology Search ([download](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)):
