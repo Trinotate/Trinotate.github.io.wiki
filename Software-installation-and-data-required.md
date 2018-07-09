@@ -21,7 +21,7 @@
 * ### HMMER/PFAM Protein Domain Identification:
     http://hmmer.org/
 
-## 2. Below are optional but recommended:
+## Below are optional but recommended:
 
 * ### signalP v4 (free academic download)
     http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp
@@ -83,3 +83,39 @@ There are two places where you'll find `--cpu 1 --compat`.  Remove the `--cpu 1`
 ![](https://github.com/Trinotate/Trinotate.github.io/blob/master/images/terminal-RNAMMER-test.png)
 
 ## 2. Sequence Databases Required
+Trinotate **relies heavily on SwissProt and Pfam**, and custom protein files are generated as described below to be specifically used with Trinotate. You can obtain the protein database files by running this Trinotate build process.  This step will download several data resources including the latest version of swissprot, pfam, and other companion resources, create and populate a Trinotate boilerplate sqlite database (**Trinotate.sqlite**), and yield ***uniprot_sprot.pep*** file to be used with BLAST, and the **_Pfam-A.hmm.gz_** file to be used for Pfam searches. Run the build process like so:
+
+    $TRINOTATE_HOME/admin/Build_Trinotate_Boilerplate_SQLite_db.pl  Trinotate
+
+and once it completes, it will provide to you:
+
+    Trinotate.sqlite
+    uniprot_sprot.pep
+    Pfam-A.hmm.gz
+
+Prepare the protein database for blast searches by:
+
+    makeblastdb -in uniprot_sprot.pep -dbtype prot
+
+Uncompress and prepare the Pfam database for use with 'hmmscan' like so:
+
+    gunzip Pfam-A.hmm.gz
+    hmmpress Pfam-A.hmm
+
+
+## 3. Running Sequence Analyses
+* ### Files needed for execution
+
+  - **Trinity.fasta** - Final product containing all the transcripts assembled by Trinity
+
+  -  **Trinity.fasta.transdecoder.pep** - Most likely Longest-ORF peptide candidates generated from the Trinity Assembly. Instructions for generation of this file can be found here: http://transdecoder.github.io/[http://transdecoder.github.io/]
+
+* ### Capturing BLAST Homologies
+![](https://github.com/Trinotate/Trinotate.github.io/blob/master/images/BLAST.png)
+
+
+
+
+
+
+.
