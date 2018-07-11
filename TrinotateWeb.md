@@ -4,8 +4,8 @@
 
 TrinotateWeb provides a web-based graphical interface to support local user-based navigation of Trinotate annotations and differential expression data. Simply run the included light-weight webserver, open your web browser and point it to your Trinotate SQLite database, and begin your data exploration.  Note, Trinotate is not yet a full-featured application, but is instead in a very early state of development. As an open source community-driven software development project, contributions are always welcome.
 
-image::images/canvasXpressLogoBig.png["CanvasXpress logo",width=200] 
-Trinotate makes extensive use of the http://canvasxpress.org[CanvasXpress] infrastructure, as developed and made publicly available by *Isaac Neuhaus*. "CanvasXpress was developed as the core visualization component for bioinformatics and systems biology analysis at Bristol-Myers Squibb" (http://canvasxpress.org/about.html[More about CanvasXpress]).
+![](images/canvasXpressLogoBig.png)
+Trinotate makes extensive use of the [CanvasXpress](http://canvasxpress.org) infrastructure, as developed and made publicly available by *Isaac Neuhaus*. "CanvasXpress was developed as the core visualization component for bioinformatics and systems biology analysis at Bristol-Myers Squibb" ([More about CanvasXpress](http://canvasxpress.org/about.html)).
 
 ## TrinotateWeb Showcase
 
@@ -16,7 +16,7 @@ The current capabilities of TrinotateWeb are showcased below (note, the interfac
 
 ## Populating Trinotate.sqlite with Expression Data 
 
-TrinotateWeb currently revolves around using the differential expression analysis pipeline supported by the Trinity suite, as described http://trinityrnaseq.sourceforge.net/#Downstream_analyses[here], specifically first generating abundance estimates using the http://trinityrnaseq.sourceforge.net/analysis/abundance_estimation.html[RSEM pipeline] and then performing the http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html[DE analysis using Bioconductor].
+TrinotateWeb currently revolves around using the differential expression analysis pipeline supported by the Trinity suite, as described [here](http://trinityrnaseq.sourceforge.net/#Downstream_analyses), specifically first generating abundance estimates using the [RSEM pipeline](http://trinityrnaseq.sourceforge.net/analysis/abundance_estimation.html) and then performing the [DE analysis using Bioconductor](http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html).
 
 After having run the above abundance estimation and DE analysis steps, you can begin loading the expression data like so:
 
@@ -34,7 +34,7 @@ After having run the above abundance estimation and DE analysis steps, you can b
 
 ## Populate Trinotate.sqlite with Transcript Expression Clusters 
 
-The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html[here].  After defining clusters, load these into the Trinotate.sqlite database like so:
+The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns [here](http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html).  After defining clusters, load these into the Trinotate.sqlite database like so:
 
   # import transcript clusters
   $TRINOTATE_HOME/util/transcript_expression/import_transcript_clusters.pl \
@@ -43,7 +43,7 @@ The Trinity analysis framework describes methods for clustering transcripts base
        --sqlite Trinotate.sqlite \
        edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20/*matrix
 
-The step of defining expression clusters can be run multiple times using different parameters according to the https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression[Trinity documentation].  Each set of clusters can be loaded in separately as above and then separately studied within TrinotateWeb.
+The step of defining expression clusters can be run multiple times using different parameters according to the [Trinity documentation](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression).  Each set of clusters can be loaded in separately as above and then separately studied within TrinotateWeb.
 
 
 ## Populate Trinotate.sqlite with Annotation Text 
@@ -76,8 +76,7 @@ To run TrinotateWeb, you'll need a light-weight webserver installed. We recommen
 
 and leave it running within your terminal window.  To stop it, type cntrl-C or exit the terminal.
 
-[NOTE]
-The number 8080 is the port at which it will be listening to connections from your web browser. You can use whatever open port is available.
+>The number 8080 is the port at which it will be listening to connections from your web browser. You can use whatever open port is available.
 
 Then, go to your web browser and visit the URL:  'http://localhost:8080/cgi-bin/index.cgi'
 
