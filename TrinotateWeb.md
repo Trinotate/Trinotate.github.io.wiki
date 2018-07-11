@@ -37,7 +37,7 @@ After having run the above abundance estimation and DE analysis steps, you can b
 
 The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns [here](http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html).  After defining clusters, load these into the Trinotate.sqlite database like so:
 
-   # import transcript clusters
+    # import transcript clusters
     $TRINOTATE_HOME/util/transcript_expression/import_transcript_clusters.pl \
          --group_name edgeR_DE_analysis \
          --analysis_name edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20 \
