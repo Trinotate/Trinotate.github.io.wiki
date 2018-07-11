@@ -4,3 +4,4 @@
 * [Automated Execution of Trinotate: Running computes and loading results](https://github.com/Trinotate/Trinotate.github.io/wiki/Automated-Execution-of-Trinotate:-Running-computes-and-loading-results)
 * [TrinotateWeb for navigating annotation and expression data](TrinotateWeb)
 * [Contact info and References](https://github.com/Trinotate/Trinotate.github.io/wiki/Contact-info-and-References)
+* [Frequent asked questions (FAQ) and known bugs](https://github.com/Trinotate/Trinotate.github.io/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
