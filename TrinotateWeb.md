@@ -4,7 +4,7 @@
 
 TrinotateWeb provides a web-based graphical interface to support local user-based navigation of Trinotate annotations and differential expression data. Simply run the included light-weight webserver, open your web browser and point it to your Trinotate SQLite database, and begin your data exploration.  Note, Trinotate is not yet a full-featured application, but is instead in a very early state of development. As an open source community-driven software development project, contributions are always welcome.
 
-<img src="images/canvasXpressLogoBig.png" width=50 />
+<img src="images/canvasXpressLogoBig.png" width="100" />
 Trinotate makes extensive use of the [CanvasXpress](http://canvasxpress.org) infrastructure, as developed and made publicly available by *Isaac Neuhaus*. "CanvasXpress was developed as the core visualization component for bioinformatics and systems biology analysis at Bristol-Myers Squibb". [More about CanvasXpress](http://canvasxpress.org/about.html).
 
 ## TrinotateWeb Showcase
