@@ -21,8 +21,8 @@ TrinotateWeb currently revolves around using the differential expression analysi
 
 After having run the above abundance estimation and DE analysis steps, you can begin loading the expression data like so:
 
-  # import the fpkm and DE analysis stuff
-  $TRINOTATE_HOME/util/transcript_expression/import_expression_and_DE_results.pl \
+     # import the fpkm and DE analysis stuff
+     $TRINOTATE_HOME/util/transcript_expression/import_expression_and_DE_results.pl \
             --sqlite Trinotate.sqlite \
             --samples_file samples_n_reads_described.txt \
             --count_matrix Trinity_trans.counts.matrix \
