@@ -1,6 +1,7 @@
 * [Home](https://github.com/Trinotate/Trinotate.github.io/wiki)
 * [Software installation and data required](https://github.com/Trinotate/Trinotate.github.io/wiki/Software-installation-and-data-required)
-* SequencesRequired, Sequence Databases Required
+* [Loading Results into a Trinotate SQLite Database](https://github.com/Trinotate/Trinotate.github.io/wiki/Loading-Above-Results-into-a-Trinotate-SQLite-Database)
+---
 * SeqAnalyses, Running Sequence Analyses
 * LoadingSQLite, Trinotate: Loading results into an SQLite database
 * OutputReport, Trinotate: Output an annotation report
