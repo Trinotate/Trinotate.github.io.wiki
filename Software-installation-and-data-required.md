@@ -190,3 +190,5 @@ $TRINOTATE_HOME/util/rnammer_support/RnammerTranscriptome.pl --transcriptome Tri
 ```
 
 Once complete, it will have generated a file:  **Trinity.fasta.rnammer.gff**, which can be loaded into Trinotate as described in sections below.
+
+## 4. Now you can proceed to next phase [Trinotate: Loading Above Results into a Trinotate SQLite Database](https://github.com/Trinotate/Trinotate.github.io/wiki/Loading-Above-Results-into-a-Trinotate-SQLite-Database)
