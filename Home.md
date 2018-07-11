@@ -1,5 +1,5 @@
 # Trinotate: Transcriptome Functional Annotation and Analysis
-![logo](https://github.com/Trinotate/Trinotate.github.io/blob/master/images/TrinotateLogo.png)
+![logo](images/TrinotateLogo.png)
 
 ## Background
 
