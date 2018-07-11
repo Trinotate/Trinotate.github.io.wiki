@@ -69,7 +69,7 @@ Simply './runMe.sh' in that directory to generate the fully populated 'Trinotate
 
 ## Running TrinotateWeb
 
-To run TrinotateWeb, you'll need a light-weight webserver installed. We recommend using https://www.lighttpd.net/[lighttpd], which is free and easy to obtain for Linux and Mac. Once installed, you can launch it via:
+To run TrinotateWeb, you'll need a light-weight webserver installed. We recommend using [lighttpd](https://www.lighttpd.net/), which is free and easy to obtain for Linux and Mac. Once installed, you can launch it via:
 
       cd $TRINOTATE_HOME
 
@@ -133,8 +133,3 @@ A given gene or transcript search will lead to a gene/transcript expression and 
 Annotation information will be displayed below, including a view of the position of the ORF on the transcript and any homology match information.
 
 ![](images/TrinotateTranscriptReport.png)
-
-
-
-
-
