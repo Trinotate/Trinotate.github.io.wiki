@@ -37,12 +37,12 @@ After having run the above abundance estimation and DE analysis steps, you can b
 
 The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns [here](http://trinityrnaseq.sourceforge.net/analysis/diff_expression_analysis.html).  After defining clusters, load these into the Trinotate.sqlite database like so:
 
-  # import transcript clusters
-  $TRINOTATE_HOME/util/transcript_expression/import_transcript_clusters.pl \
-       --group_name edgeR_DE_analysis \
-       --analysis_name edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20 \
-       --sqlite Trinotate.sqlite \
-       edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20/*matrix
+   # import transcript clusters
+    $TRINOTATE_HOME/util/transcript_expression/import_transcript_clusters.pl \
+         --group_name edgeR_DE_analysis \
+         --analysis_name edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20 \
+         --sqlite Trinotate.sqlite \
+         edgeR_trans/diffExpr.P0.001_C2.matrix.R.all.RData.clusters_fixed_P_20/*matrix
 
 The step of defining expression clusters can be run multiple times using different parameters according to the [Trinity documentation](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression).  Each set of clusters can be loaded in separately as above and then separately studied within TrinotateWeb.
 
@@ -55,15 +55,15 @@ Any free-text annotation can be applied to your input transcripts, and these dat
 
 you can use that file instead.  Just realize that the TrinotateWeb text-querying is currently soley based on this 'annotation text'.  Load the annotations into the Trinotate.sqlite database like so:
 
-   # Load annotations
-   $TRINOTATE_HOME/util/annotation_importer/import_transcript_names.pl Trinotate.sqlite Trinotate_report.xls
+     # Load annotations
+     $TRINOTATE_HOME/util/annotation_importer/import_transcript_names.pl Trinotate.sqlite Trinotate_report.xls
 
 
 ## Sample data 
 
 A full set of sample data for loading a Trinotate.sqlite database and populating it with expression and annotation data according to the above steps is provided at
 
-  $TRINOTATE_HOME/sample_data/
+     $TRINOTATE_HOME/sample_data/
 
 Simply './runMe.sh' in that directory to generate the fully populated 'Trinotate.sqlite' database that's ready for exploration using TrinotateWeb.
 
@@ -71,9 +71,9 @@ Simply './runMe.sh' in that directory to generate the fully populated 'Trinotate
 
 To run TrinotateWeb, you'll need a light-weight webserver installed. We recommend using https://www.lighttpd.net/[lighttpd], which is free and easy to obtain for Linux and Mac. Once installed, you can launch it via:
 
-    cd $TRINOTATE_HOME
+      cd $TRINOTATE_HOME
 
-    ./run_TrinotateWebserver.pl 8080
+      ./run_TrinotateWebserver.pl 8080
 
 and leave it running within your terminal window.  To stop it, type cntrl-C or exit the terminal.
 
