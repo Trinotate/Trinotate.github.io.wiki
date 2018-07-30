@@ -3,8 +3,9 @@ The error bellow commonly occurs because, to run **TrinotateWeb** you need a **l
 
 | Error | Solution |
 | --- | --- |
-| `Error encountered: install_driver(SQLite) failed: Can't locate DBD/SQLite.pm in @INC (you may need to install the DBD::SQLite module)....` | `sudo cpan install DBD::SQLite module` |
-| `Error encountered: install_driver(SQLite) failed: Can't locate HTML/SQLite.pm in @INC (you may need to install the HTML::Template module)....` | `sudo cpan install HTML::Template` |
+| Error encountered: install_driver(SQLite) failed: Can't locate DBD/SQLite.pm in @INC (you may need to install the DBD::SQLite module).... | `sudo cpan install DBD::SQLite module` |
+| Error encountered: install_driver(SQLite) failed: Can't locate HTML/SQLite.pm in @INC (you may need to install the HTML::Template module).... | `sudo cpan install HTML::Template` |
+| Can't locate XML/Simple.pm in @INC (you may need to install the XML::Simple module) (@INC contains:... | `sudo cpan install XML::Simple` |
 
 
 
