@@ -108,7 +108,7 @@ Uncompress and prepare the Pfam database for use with 'hmmscan' like so:
 
   - **Trinity.fasta** - Final product containing all the transcripts assembled by Trinity
 
-  -  **Trinity.fasta.transdecoder.pep** - Most likely Longest-ORF peptide candidates generated from the Trinity Assembly. Instructions for generation of this file can be found here: http://transdecoder.github.io/[http://transdecoder.github.io/]
+  -  **Trinity.fasta.transdecoder.pep** - Most likely Longest-ORF peptide candidates generated from the Trinity Assembly. Instructions for generation of this file can be found here: [http://transdecoder.github.io/](http://transdecoder.github.io/)
 
 * ### Capturing BLAST Homologies
 ![](https://trinotate.github.io/images/BLAST.png)
