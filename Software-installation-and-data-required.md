@@ -125,6 +125,8 @@ NOTE: This step will undoubtedly take the longest, for very large files executio
 | `blastp -query transdecoder.pep -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 > blastp.outfmt6` | Search Transdecoder-predicted proteins |
 
 
+>Note use of '--max_target_seqs 1', and while this might not report the best match with dna-level searches [see Shah 2018](https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/bty833/5106166), I find it does seem to work as intuited with protein database searches.
+
 In addition to searching uniprot_sprot.pep, you can search any other protein database and load the results in as a custom protein database. Searching Swissprot, however, is critical to Trinotate, because that's where it retrieves the various Kegg, GO, and Eggnog, etc., annotations from.
 
 >Note
