@@ -78,6 +78,11 @@ There are two places where you'll find `--cpu 1 --compat`.  Remove the `--cpu 1`
     ../rnammer -S bac -m lsu,ssu,tsu -xml ecoli.xml -gff ecoli.gff -h ecoli.hmmreport < ecoli.fsa
 
 ##### If it runs without error AND generates new `ecoli.xml`, `ecoli.gff`, and `ecoli.hmmreport` files (check the datestamps on the files via `ls -ltr`), then congratulate yourself for successfully installing **rnammer**. You will see something like bellow:
+>NOTE: In this example sometimes you may see the error bellow. 
+If you get this error, please take a look [here](https://github.com/Trinotate/Trinotate.github.io/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
+
+    Can't locate XML/Simple.pm in @INC (you may need to install the XML::Simple module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.22.1 /usr/local/share/perl/5.22.1 /usr/lib/x86_64-linux-gnu/perl5/5.22 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl/5.22 /usr/share/perl/5.22 /usr/local/lib/site_perl /usr/lib/x86_64-linux-gnu/perl-base .) ...
+
 
 
 ![](https://trinotate.github.io/images/terminal-RNAMMER-test.png)
