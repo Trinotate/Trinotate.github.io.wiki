@@ -11,7 +11,7 @@ usage: Trinotate <sqlite.db> <command> <input> [...]
 -   Initial import of transcriptome and protein data:
     
     ```
-    init --gene_trans_map <file> --transcript_fasta <file> --transdecoder_pep <file>
+    $TRINOTATE_HOME/Trinotate Trinotate.sqlite init --gene_trans_map <file> --transcript_fasta <file> --transdecoder_pep <file>
     ```
     
 -   Transdecoder protein search results:
