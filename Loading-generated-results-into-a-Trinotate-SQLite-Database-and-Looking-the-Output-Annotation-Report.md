@@ -1,4 +1,4 @@
-The following commands will import the results from the bioinformatic computes performed above into a Trinotate SQLite database. All operations are performed using the included  _Trinotate_  utility. Usage is like so:
+The following commands will import the results from the bioinformatic computes performed in [previows step](https://github.com/Trinotate/Trinotate.github.io/wiki/Software-installation-and-data-required) into a Trinotate SQLite database. All operations are performed using the included  _Trinotate_  utility. Usage is like so:
 
 ```
 usage: Trinotate <sqlite.db> <command> <input> [...]
