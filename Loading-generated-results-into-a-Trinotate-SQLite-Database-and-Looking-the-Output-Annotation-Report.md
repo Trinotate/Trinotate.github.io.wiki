@@ -1,46 +1,41 @@
 The following commands will import the results from the bioinformatic computes performed in [previows step](https://github.com/Trinotate/Trinotate.github.io/wiki/Software-installation-and-data-required) into a Trinotate SQLite database. All operations are performed using the included  _Trinotate_  utility. Usage is like so:
 
 ```
-usage: Trinotate <sqlite.db> <command> <input> [...]
-```
+me@master ~ $ $TRINOTATE_HOME/Trinotate
 
-```
-<commands>:
-```
 
--   Initial import of transcriptome and protein data:
-    
-    ```
-    $TRINOTATE_HOME/Trinotate Trinotate.sqlite init --gene_trans_map <file> --transcript_fasta <file> --transdecoder_pep <file>
-    ```
-    
--   Transdecoder protein search results:
-    
-    ```
-    LOAD_swissprot_blastp <file>
-    LOAD_pfam <file>
-    LOAD_tmhmm <file>
-    LOAD_signalp <file>
-    ```
-    
--   Trinity transcript search results:
-    
-    ```
-    LOAD_swissprot_blastx <file>
-    LOAD_rnammer <file>
-    ```
-    
--   Load custom blast results using any searchable database
-    
-    ```
-    LOAD_custom_blast --outfmt6 <file> --prog <blastp|blastx> --dbtype <database_name>
-    ```
-    
--   report generation:
-    
-    ```
-    report [ -E (default: 1e-5) ] [--pfam_cutoff DNC|DGC|DTC|SNC|SGC|STC (default: DNC=domain noise cutoff)]
-    ```
+   usage: /home/me/Trinotate/bin/Trinotate-Trinotate-v3.2.0/Trinotate <sqlite.db> <command> <input> [...]
+
+
+     <commands>: 
+
+         * Initial import of transcriptome and protein data:
+
+             init --gene_trans_map <file> --transcript_fasta <file> --transdecoder_pep <file>
+
+         * Transdecoder protein search results:
+
+             LOAD_swissprot_blastp <file>
+             LOAD_pfam <file>
+             LOAD_tmhmm <file>
+             LOAD_signalp <file>
+
+          * Trinity transcript search results:
+
+             LOAD_swissprot_blastx <file>
+             LOAD_rnammer <file>
+             
+
+          * Load custom blast results using any searchable database
+
+
+             LOAD_custom_blast --outfmt6 <file> --prog <blastp|blastx> --dbtype <database_name>
+
+
+          * report generation:
+
+             report [ -E (default: 1e-5) ] [--pfam_cutoff DNC|DGC|DTC|SNC|SGC|STC (default: DNC=domain noise cutoff)]
+```
     
 
 Follow the steps below to obtain a boilerplate Trinotate sqlite database and populate it with your data.
