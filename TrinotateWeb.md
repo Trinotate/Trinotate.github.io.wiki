@@ -35,7 +35,7 @@ After having run the above abundance estimation and DE analysis steps, you can b
 
 ## Populate Trinotate.sqlite with Transcript Expression Clusters 
 
-The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns [here](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression#extracting-and-clustering-differentially-expressed-transcripts).  After defining clusters, load these into the Trinotate.sqlite database like so:
+The Trinity analysis framework describes methods for clustering transcripts based on related expression patterns [here](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression#automatically-partitioning-genes-into-expression-clusters).  After defining clusters, load these into the Trinotate.sqlite database like so:
 
     # import transcript clusters
     $TRINOTATE_HOME/util/transcript_expression/import_transcript_clusters.pl \
