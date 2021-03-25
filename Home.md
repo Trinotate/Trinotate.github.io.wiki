@@ -19,9 +19,9 @@ A proper 'Trinotate and TrinotateWeb' paper will eventually be written.  In the 
 Bryant DM, Johnson K, DiTommaso T, Tickle T, Couger MB, Payzin-Dogru D, Lee
 TJ, Leigh ND, Kuo TH, Davis FG, Bateman J, Bryant S, Guzikowski AR, Tsai SL,
 Coyne S, Ye WW, Freeman RM Jr, Peshkin L, Tabin CJ, Regev A, Haas BJ, Whited JL. 
-[A Tissue-Mapped Axolotl De Novo Transcriptome Enables Identification of Limb
+A Tissue-Mapped Axolotl De Novo Transcriptome Enables Identification of Limb
 Regeneration Factors. Cell Rep. 2017 Jan 17;18(3):762-776. doi:
-10.1016/j.celrep.2016.12.063. PubMed PMID: 28099853; PubMed Central PMCID:
+10.1016/j.celrep.2016.12.063. [PubMed PMID: 28099853; PubMed Central PMCID:
 PMC5419050.](https://www.cell.com/cell-reports/fulltext/S2211-1247(16)31770-3)
 
 
